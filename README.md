@@ -52,6 +52,6 @@ All conversion happens inside your browser using JavaScript. Files you select ar
 
 ## About
 
-Built by **Janmin**, a content creator and tool builder from Pakistan. The idea is simple — the small file jobs that come up every day should take seconds, not a software install or a paid subscription.
+Built by **Faiza**, a content creator and tool builder from Pakistan. The idea is simple — the small file jobs that come up every day should take seconds, not a software install or a paid subscription.
 
 ⭐ If TheToolNest saved you time, consider giving this repository a star!
