@@ -2,7 +2,7 @@
 
 **Free online converter tools — PDF to Image, Image to CSV, Merge PDF, QR Code Generator and more. No sign-up, no watermark.**
 
-🌐 **Live website:** https://faiza76.github.io/thetoolnest.github.io/
+🌐 **Live website:** https://faizarai.github.io/thetoolnest.github.io/
 
 TheToolNest is a free collection of 15 everyday file tools that run completely in your browser. Your files are never uploaded to a server, so documents and photos stay private on your own device. Every tool works on phone and computer, with no account, no watermark and no daily limit.
 
@@ -10,21 +10,21 @@ TheToolNest is a free collection of 15 everyday file tools that run completely i
 
 | Tool | What it does |
 | --- | --- |
-| [PDF to Image](https://faiza76.github.io/thetoolnest.github.io/pdf-to-image/) | Turn every PDF page into a JPG or PNG image |
-| [Image to CSV](https://faiza76.github.io/thetoolnest.github.io/image-to-csv/) | Read a table photo or screenshot and get Excel-ready CSV data |
-| [Image to PDF](https://faiza76.github.io/thetoolnest.github.io/image-to-pdf/) | Combine images into one PDF file |
-| [Merge PDF](https://faiza76.github.io/thetoolnest.github.io/merge-pdf/) | Join two or more PDF files into one |
-| [PDF to Text](https://faiza76.github.io/thetoolnest.github.io/pdf-to-text/) | Extract the text inside a PDF |
-| [Image Converter](https://faiza76.github.io/thetoolnest.github.io/image-converter/) | Convert PNG, JPG, WebP and GIF images |
-| [Compress Image](https://faiza76.github.io/thetoolnest.github.io/compress-image/) | Make image files smaller without losing much quality |
-| [CSV ⇄ JSON](https://faiza76.github.io/thetoolnest.github.io/csv-to-json/) | Convert CSV data to JSON and back |
-| [Text to PDF](https://faiza76.github.io/thetoolnest.github.io/text-to-pdf/) | Turn plain text into a PDF document |
-| [QR Code Generator](https://faiza76.github.io/thetoolnest.github.io/qr-code-generator/) | Create QR codes for links and text |
-| [Word Counter](https://faiza76.github.io/thetoolnest.github.io/word-counter/) | Count words, characters and sentences |
-| [Password Generator](https://faiza76.github.io/thetoolnest.github.io/password-generator/) | Generate strong random passwords |
-| [Color Converter](https://faiza76.github.io/thetoolnest.github.io/color-converter/) | Convert HEX, RGB and HSL colors |
-| [Unit Converter](https://faiza76.github.io/thetoolnest.github.io/unit-converter/) | Convert length, weight, temperature and more |
-| [Image to Base64](https://faiza76.github.io/thetoolnest.github.io/image-to-base64/) | Encode an image as Base64, or decode it back |
+| [PDF to Image](https://faizarai.github.io/thetoolnest.github.io/pdf-to-image/) | Turn every PDF page into a JPG or PNG image |
+| [Image to CSV](https://faizarai.github.io/thetoolnest.github.io/image-to-csv/) | Read a table photo or screenshot and get Excel-ready CSV data |
+| [Image to PDF](https://faizarai.github.io/thetoolnest.github.io/image-to-pdf/) | Combine images into one PDF file |
+| [Merge PDF](https://faizarai.github.io/thetoolnest.github.io/merge-pdf/) | Join two or more PDF files into one |
+| [PDF to Text](https://faizarai.github.io/thetoolnest.github.io/pdf-to-text/) | Extract the text inside a PDF |
+| [Image Converter](https://faizarai.github.io/thetoolnest.github.io/image-converter/) | Convert PNG, JPG, WebP and GIF images |
+| [Compress Image](https://faizarai.github.io/thetoolnest.github.io/compress-image/) | Make image files smaller without losing much quality |
+| [CSV ⇄ JSON](https://faizarai.github.io/thetoolnest.github.io/csv-to-json/) | Convert CSV data to JSON and back |
+| [Text to PDF](https://faizarai.github.io/thetoolnest.github.io/text-to-pdf/) | Turn plain text into a PDF document |
+| [QR Code Generator](https://faizarai.github.io/thetoolnest.github.io/qr-code-generator/) | Create QR codes for links and text |
+| [Word Counter](https://faizarai.github.io/thetoolnest.github.io/word-counter/) | Count words, characters and sentences |
+| [Password Generator](https://faizarai.github.io/thetoolnest.github.io/password-generator/) | Generate strong random passwords |
+| [Color Converter](https://faizarai.github.io/thetoolnest.github.io/color-converter/) | Convert HEX, RGB and HSL colors |
+| [Unit Converter](https://faizarai.github.io/thetoolnest.github.io/unit-converter/) | Convert length, weight, temperature and more |
+| [Image to Base64](https://faizarai.github.io/thetoolnest.github.io/image-to-base64/) | Encode an image as Base64, or decode it back |
 
 ## Why TheToolNest?
 
@@ -35,7 +35,7 @@ TheToolNest is a free collection of 15 everyday file tools that run completely i
 
 ## How to use
 
-1. Open the [live website](https://faiza76.github.io/thetoolnest.github.io/)
+1. Open the [live website](https://faizarai.github.io/thetoolnest.github.io/)
 2. Pick a tool, or search for the one you need
 3. Drop your file, choose your options, and download the result
 
