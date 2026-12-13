@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://faiza76.github.io/thetoolnest.github.io/sitemap.xml
